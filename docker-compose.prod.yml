@@ -48,7 +48,7 @@ services:
       - hermes-voice
 
   litellm:
-    image: ghcr.io/berriai/litellm@sha256:11175975a3093e05e92faee2fe2fe3412a3ae2fcaa849eb0fe25d5f0d8bcb2e9  # 1.104.2
+    image: ghcr.io/berriai/litellm@sha256:64fa7b0363586fbf7bb4498d602cc41fe1b9419d2dda0851a3ff269ff11a3dbb  # 1.104.2
     container_name: litellm
     ports:
       - "4000:4000"
